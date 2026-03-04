@@ -1,0 +1,105 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    color: #333;
+}
+#taskInput {
+    padding: 10px;
+    width: 200px;
+    margin-right: 10px;
+}
+#taskTemplate {
+    margin-top: 20px;
+    color: #333;
+    padding: 20px;
+}
+button {
+    padding: 10px 15px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #0056b3;
+}
+.todo-container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+li {
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 4px;
+    align-items: center;
+    text-decoration: none;
+}
+#delete {
+    background-color: #dc3545;
+} 
+
+@media (max-width: 600px) {
+    .todo-container {
+        width: 90%;
+        padding: 10px;
+    }
+    #taskInput {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    #taskTemplate {
+        padding: 10px;
+    }
+}
+@media (max-width: 400px) {
+    h1 {
+        font-size: 24px;
+    }
+    #taskInput {
+        width: 80%;
+    }
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    #taskTemplate {
+        padding: 10px;
+    }
+}
+@media (max-width: 300px) {
+    h1 {
+        font-size: 20px;
+    }
+    #taskInput {
+        width: 80%;
+    }
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    #taskTemplate {
+        padding: 10px;
+    }
+}
+
